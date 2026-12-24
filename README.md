@@ -1,5 +1,7 @@
 # Safe Media Guard
 
+[![Run AI Safety Eval Tests](https://github.com/Stan45E/safe-media-guard/actions/workflows/tests.yml/badge.svg)](https://github.com/Stan45E/safe-media-guard/actions/workflows/tests.yml)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Stan45E/safe-media-guard/blob/main/demo.ipynb)
 
 Lightweight, local-first **AI safety & governance toolkit** that:
